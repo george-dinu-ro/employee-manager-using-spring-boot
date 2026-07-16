@@ -1,3 +1,17 @@
 spring:
   application:
     name: employee-manager
+  datasource:
+    url: jdbc:h2:file:./data/employee-db
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: pass
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
